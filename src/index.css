@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+/* Scene design tokens — from the Claude Design scene export */
+@theme {
+  --color-ink: #0b0a09;
+  --color-panel: #1b1917;
+  --color-paper: #efebe2;
+  --color-brass: #b4934f;
+  --color-wine: #6e1e28;
+  --color-cream: #ede9e0;
+  --color-cream-soft: #c8c3b8;
+  --color-cream-mute: #948e82;
+  --color-cream-hi: #f4f1e9;
+  --color-cream-dim: #e4dfd3;
+  --color-hairline: rgba(237, 233, 224, 0.14);
+  --color-chipline: rgba(237, 233, 224, 0.28);
+
+  /* Instrument Serif / Archivo are latin-only; Cyrillic falls back like the design did */
+  --font-display: "Instrument Serif", Georgia, "Times New Roman", serif;
+  --font-sans: "Archivo", "Helvetica Neue", Arial, ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background-color: var(--color-ink);
+  color: var(--color-cream);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--color-brass);
+  color: var(--color-ink);
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
