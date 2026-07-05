@@ -13,10 +13,19 @@ export default function StorePage() {
   if (!store) return <Navigate to="/" replace />
 
   const storeProducts = products.filter((p) => p.storeId === id)
-  const igLink = (cls) => (
-    <a href={instagramUrl(store.instagram)} target="_blank" rel="noreferrer" className={cls}>
-      {store.instagram}
-    </a>
+  const contacts = [
+    [instagramUrl(store.instagram), store.instagram],
+    ...(store.telegram ? [[store.telegram, store.telegram.replace('https://', '')]] : []),
+    ...(store.whatsapp ? [[store.whatsapp, 'WhatsApp']] : []),
+  ]
+  const contactLinks = (wrap, cls) => (
+    <div className={wrap}>
+      {contacts.map(([href, label]) => (
+        <a key={href} href={href} target="_blank" rel="noreferrer" className={cls}>
+          {label}
+        </a>
+      ))}
+    </div>
   )
 
   return (
@@ -38,9 +47,10 @@ export default function StorePage() {
         </div>
         <div className="absolute bottom-12 right-16 hidden text-right md:block">
           <div className="text-xs text-cream-dim">{field(store, 'address')}</div>
-          <div className="mt-1.5">
-            {igLink('inline-block border-b border-cream-hi/50 text-xs text-cream-hi transition-colors duration-300 hover:border-cream-hi')}
-          </div>
+          {contactLinks(
+            'mt-1.5 flex flex-col items-end gap-1',
+            'border-b border-cream-hi/50 text-xs text-cream-hi transition-colors duration-300 hover:border-cream-hi',
+          )}
         </div>
       </section>
 
@@ -49,9 +59,7 @@ export default function StorePage() {
         <div>
           <div className="mb-4 md:hidden">
             <div className="text-[11px] text-cream-mute">{field(store, 'address')}</div>
-            <div className="mt-1.5">
-              {igLink('inline-block border-b border-cream/40 text-xs text-cream')}
-            </div>
+            {contactLinks('mt-1.5 flex flex-wrap gap-x-4 gap-y-1', 'border-b border-cream/40 text-xs text-cream')}
           </div>
           <p className="max-w-[560px] text-sm leading-[1.7] text-cream-soft md:text-lg">
             {field(store, 'desc')}

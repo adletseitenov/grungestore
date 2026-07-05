@@ -27,15 +27,18 @@ export const stores = [
     name: 'Sauvage Outlet',
     tagline: 'Quiet luxury, considered edit.',
     descRu:
-      'Отобранные вещи для тех, кто не гонится за логотипом: сдержанный крой, благородные ткани, вневременной гардероб.',
+      'Винтажный люкс и отобранные вещи для тех, кто не гонится за логотипом: сдержанный крой, благородные ткани, вневременной гардероб.',
     descEn:
-      'A considered edit for those who do not chase logos: restrained cuts, noble fabrics, a timeless wardrobe.',
+      'Vintage luxury and a considered edit for those who do not chase logos: restrained cuts, noble fabrics, a timeless wardrobe.',
     addressRu: 'Алматы, ул. Кажымукана, 49, ЖК Royal',
     addressEn: 'Almaty, Kazhymukan St, 49, Royal residence',
     instagram: '@sauvage.outlet',
+    // real contacts from the SAUVAGE VINTAGE channel (t.me/LuiLeiAlmaty)
+    telegram: 'https://t.me/LuiLeiAlmaty',
+    whatsapp: 'https://wa.me/77710562920',
     accent: '#B4934F',
     accentSoft: '#3A311F',
-    brands: ['The Row', 'Brunello Cucinelli', 'Bottega Veneta', 'Jil Sander', 'Giorgio Armani'],
+    brands: ['The Row', 'Brunello Cucinelli', 'Bottega Veneta', 'Jil Sander', 'Giorgio Armani', 'Tom Ford', 'Yves Saint Laurent'],
     editorialRu:
       'Sauvage Outlet — это гардероб без шума: кашемир, лён и кожа вместо принтов и логотипов. Здесь роскошь измеряется тканью и посадкой, а не узнаваемостью бренда.',
     editorialEn:
@@ -95,6 +98,10 @@ const rawProducts = [
   { id: 'so-pants', storeId: 'sauvage-outlet', brand: 'Jil Sander', nameRu: 'Широкие брюки из шерсти', nameEn: 'Wide wool trousers', category: 'Одежда', price: 210000, sizes: ['S', 'M', 'L'], descRu: 'Антрацитовая шерсть, высокая посадка, чистая линия силуэта.', descEn: 'Anthracite wool, high rise, clean silhouette line.' },
   { id: 'so-shirt', storeId: 'sauvage-outlet', brand: 'Giorgio Armani', nameRu: 'Шёлковая рубашка свободного кроя', nameEn: 'Relaxed silk shirt', category: 'Одежда', price: 175000, sizes: ['S', 'M', 'L', 'XL'], descRu: 'Серо-бежевый шёлк, скользящая драпировка, перламутровые пуговицы.', descEn: 'Grey-beige silk, fluid drape, mother-of-pearl buttons.' },
   { id: 'so-coat', storeId: 'sauvage-outlet', brand: 'The Row', nameRu: 'Пальто из верблюжьей шерсти', nameEn: 'Camel hair coat', category: 'Верхняя одежда', price: 590000, sizes: ['S', 'M', 'L'], descRu: 'Верблюжья шерсть, скрытая застёжка, силуэт кокон.', descEn: 'Pure camel hair, concealed closure, cocoon silhouette.' },
+  // real vintage positions from the SAUVAGE VINTAGE Telegram channel (prices at −50%)
+  { id: 'so-tf-boots', storeId: 'sauvage-outlet', brand: 'Tom Ford', nameRu: 'Сапоги Tom Ford', nameEn: 'Tom Ford boots', category: 'Обувь', price: 561000, sizes: ['38', '39', '40'], descRu: 'Винтажная пара из архива бутика, состояние люкс. Цена со скидкой 50%.', descEn: 'Vintage pair from the boutique archive, pristine condition. Price includes the 50% off.' },
+  { id: 'so-tf-ankle', storeId: 'sauvage-outlet', brand: 'Tom Ford', nameRu: 'Ботинки Tom Ford', nameEn: 'Tom Ford ankle boots', category: 'Обувь', price: 676500, sizes: ['39', '40', '41'], descRu: 'Винтаж, чёрная кожа, литая фурнитура. Цена со скидкой 50%.', descEn: 'Vintage, black leather, cast hardware. Price includes the 50% off.' },
+  { id: 'so-ysl-boots', storeId: 'sauvage-outlet', brand: 'Yves Saint Laurent', nameRu: 'Сапоги Yves Saint Laurent', nameEn: 'Yves Saint Laurent boots', category: 'Обувь', price: 307500, sizes: ['37', '38', '39'], descRu: 'Винтажная пара из архива бутика. Цена со скидкой 50%.', descEn: 'Vintage pair from the boutique archive. Price includes the 50% off.' },
 
   { id: 'in-skirt', storeId: 'intellect', brand: 'Jacquemus', nameRu: 'Юбка-миди из фактурного хлопка', nameEn: 'Textured cotton midi skirt', category: 'Одежда', price: 148000, sizes: ['XS', 'S', 'M'], descRu: 'Плотный хлопок, коническая форма, скрытая молния сбоку.', descEn: 'Dense cotton, conical shape, hidden side zip.' },
   { id: 'in-sweater', storeId: 'intellect', brand: 'Ami Paris', nameRu: 'Свитер с вышитым сердцем', nameEn: 'Embroidered heart sweater', category: 'Одежда', price: 132000, sizes: ['S', 'M', 'L'], descRu: 'Тёмно-синяя шерсть, фирменная вышивка, округлый ворот.', descEn: 'Navy wool, signature embroidery, round neck.' },
